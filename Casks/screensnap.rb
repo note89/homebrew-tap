@@ -1,6 +1,6 @@
 cask "screensnap" do
-  version "0.5.0"
-  sha256 "54a33816c378f1eae77a3123382970eceaa6a76e7f48bee2b0d69a404f4e6203"
+  version "0.5.1"
+  sha256 "c8ee9a300917a22f7b603b02a948f39e405e3435583a04d7c53c698c14ff2faa"
 
   url "https://github.com/note89/screensnap/releases/download/v#{version}/Screensnap-#{version}.zip"
   name "Screensnap"
